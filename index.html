@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hafid Masnurillah – Portofolio</title>
+<meta name="description" content="Portofolio Hafid Masnurillah S.Kom - Junior Network Administrator & Junior Web and Application Development">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=23.0">
+</head>
+
+<body>
+
+<div id="bar"></div>
+<canvas id="spider-canvas"></canvas>
+<canvas id="bg-glow-canvas"></canvas>
+
+<!-- HEADER / NAVBAR GLASS STYLE -->
+<header id="top">
+  <div class="nb">
+
+    <a class="logo" href="#splash" aria-label="Hafid Masnurillah S.Kom, ke beranda">
+      <span class="lgi">
+        <img src="foto/hero.jpg" alt="Hafid Masnurillah">
+      </span>
+      <span class="logo-name">Hafid Masnurillah S.Kom</span>
+    </a>
+
+    <nav id="menu" aria-label="Navigasi utama">
+      <ul>
+        <li><a href="#home">Beranda</a></li>
+        <li><a href="#pendidikan">Pendidikan</a></li>
+        <li><a href="#pengalaman">Pengalaman</a></li>
+        <li><a href="#keahlian">Keahlian</a></li>
+        <li><a href="#sertifikat">Sertifikat</a></li>
+        <li><a href="#pencapaian">Pencapaian</a></li>
+        <li><a href="#motivasi">Motivasi</a></li>
+        <li><a href="#hobi">Hobi</a></li>
+      </ul>
+
+      <a class="cta" href="#kontak">Hubungi Saya</a>
+    </nav>
+
+    <a class="cta d" href="#kontak">Hubungi Saya</a>
+
+    <button id="mb" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="menu">
+      <span></span><span></span><span></span>
+    </button>
+
+  </div>
+</header>
+
+<div id="scrim"></div>
+
+<!-- HERO SECTION -->
+<section id="splash" aria-label="Opening Portofolio">
+  <div class="wrap splash-hero">
+
+    <div class="hero-text-col">
+      <span class="sp-greeting">HELLO, I'M ✦</span>
+      <h1 class="sp-main-name">Hafid</h1>
+      <p class="sp-tagline">Junior Network Administrator &amp; Junior Web and Application Development</p>
+
+      <a class="sp-skip-btn" href="#home" aria-label="Lanjutkan ke halaman About Me">
+        <span>View Profile</span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <path d="M12 5v14M5 12l7 7 7-7"/>
+        </svg>
+      </a>
+    </div>
+
+    <div class="hero-photo-col">
+      <div class="arch-frame">
+        <img src="foto/val.png" alt="Hafid Masnurillah" class="hero-cutout-img">
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<main>
+
+<!-- ABOUT ME SECTION -->
+<section id="home">
+  <div class="wrap">
+    <div class="about-card-dark">
+
+      <div class="about-text-col">
+        <span class="about-eyebrow">ABOUT ME</span>
+        <h2>Hafid Masnurillah S.Kom</h2>
+        <p>
+          Lulusan S1 Teknik Informatika Universitas Muhammadiyah
+          Sidoarjo dengan fokus pada bidang <strong>Junior Network
+          Administrator</strong> dan <strong>Junior Web &amp; Application
+          Development</strong>.
+        </p>
+        <p>
+          Berpengalaman On Job Training di departemen IT
+          PT.&nbsp;Güntner Indonesia — terbiasa menjaga stabilitas
+          jaringan serta merancang antarmuka web yang fungsional
+          dan ramah pengguna.
+        </p>
+        <p>
+          Terampil dalam monitoring jaringan, konfigurasi MikroTik,
+          troubleshooting hardware &amp; software, serta membangun
+          website responsif dengan HTML, CSS, dan JavaScript.
+        </p>
+      </div>
+
+      <div class="social-card">
+        <h3>Social Media</h3>
+        <div class="social-items">
+
+          <a href="https://www.tiktok.com/@hafid_masnurillah12" target="_blank" rel="noopener" class="social-item">
+            <div class="social-icon tiktok">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 1 1-5.2-1.74 2.89 2.89 0 0 1 2.31-1.39V9.06a6.35 6.35 0 0 0-3.5 1 6.33 6.33 0 0 0-2.81 5.2 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.34-6.34V8.89c1.29.92 2.85 1.46 4.54 1.46v-3.66a4.83 4.83 0 0 1-1.8-.36z"/>
+              </svg>
+            </div>
+            <div class="social-meta">
+              <span class="platform-name">TikTok</span>
+              <span class="platform-handle">masnurr.id</span>
+            </div>
+          </a>
+
+          <a href="https://www.instagram.com/hafiddz62" target="_blank" rel="noopener" class="social-item">
+            <div class="social-icon instagram">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+              </svg>
+            </div>
+            <div class="social-meta">
+              <span class="platform-name">Instagram</span>
+              <span class="platform-handle">hafiddz62</span>
+            </div>
+          </a>
+
+          <a href="https://www.facebook.com/hafidmasnurillah.hafidmasnurillah.37/" target="_blank" rel="noopener" class="social-item">
+            <div class="social-icon facebook">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+              </svg>
+            </div>
+            <div class="social-meta">
+              <span class="platform-name">Facebook</span>
+              <span class="platform-handle">Mas jepitss</span>
+            </div>
+          </a>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PENDIDIKAN -->
+<section id="pendidikan">
+  <div class="wrap">
+    <div class="edu-dark">
+
+      <h2 class="edu-big-title">Latar Belakang Pendidikan</h2>
+
+      <div class="edu-left">
+
+        <div class="edu-info">
+          <h3>Universitas Muhammadiyah Sidoarjo</h3>
+          <p class="edu-year">2022 – 2026</p>
+          <p class="edu-uni">S1 Teknik Informatika</p>
+          <p class="edu-addr">Jl. Raya Gelam 250, Sidoarjo, Jawa Timur</p>
+
+          <div class="edu-kompetensi">
+            <strong>Bidang Kompetensi</strong>
+            <ul>
+              <li>Jaringan Komputer, Telekomunikasi &amp; Maintenance IT</li>
+              <li>Pengembangan Perangkat Lunak &amp; Web</li>
+              <li>Pemodelan 3D &amp; Augmented / Extended Reality</li>
+              <li>Administrasi &amp; Manajemen Data Sistem</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="edu-info edu-sma">
+          <h3>SMA Negeri 1 Bangil</h3>
+          <p class="edu-year">2018 – 2021</p>
+          <p class="edu-uni">Jurusan IPS</p>
+          <p class="edu-addr">Jl. Bader No.3, Kalirejo, Bangil</p>
+        </div>
+
+      </div>
+
+      <div class="edu-right">
+        <div class="edu-grad-photo">
+          <img src="foto/uhuy.webp" alt="Foto Hafid Masnurillah">
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PENGALAMAN -->
+<section id="pengalaman">
+  <div class="wrap">
+    <h2>Pengalaman Profesional</h2>
+
+    <div class="exp">
+
+      <article class="job">
+        <div class="im">
+          <img src="foto/it.jpg" alt="Administrasi aset dan perangkat jaringan">
+        </div>
+        <div class="tx">
+          <h3>IT Support &amp; Network Intern</h3>
+          <div class="meta">
+            <b>Agu 2024 - Sep 2024</b>
+            <span>PT. Güntner Indonesia</span>
+          </div>
+          <p>
+            Mendukung monitoring jaringan internal, pemeliharaan perangkat keras dan lunak, troubleshooting kendala konektivitas pengguna, serta pencatatan administrasi aset perangkat IT.
+          </p>
+        </div>
+      </article>
+
+      <article class="job">
+        <div class="im">
+          <img src="foto/crew.jpg" alt="Operasional sistem dan kontrol stok">
+        </div>
+        <div class="tx">
+          <h3>Crew Store &amp; Stock Control</h3>
+          <div class="meta">
+            <b>Sep 2021 - Nov 2021</b>
+            <span>PT. Midi Utama Indonesia Tbk (Alfamidi)</span>
+          </div>
+          <p>
+            Melakukan pengecekan fisik stok barang secara berkala dan mencocokkannya dengan data sistem, memantau kualitas produk dengan metode FIFO/FEFO, serta menjaga kelancaran operasional harian.
+          </p>
+        </div>
+      </article>
+
+      <article class="job">
+        <div class="im">
+          <img src="foto/fnd.jpg" alt="Manajemen operasional dan pengembangan digital">
+        </div>
+        <div class="tx">
+          <h3>Founder &amp; Digital Operations</h3>
+          <div class="meta">
+            <b>2025 - Sekarang</b>
+            <span>HF Parfume</span>
+          </div>
+          <p>
+            Mengelola pencatatan operasional dan data transaksi secara digital, menyusun laporan rutin, serta mengoptimalkan pemasaran dan katalog produk berbasis platform digital.
+          </p>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- KEAHLIAN -->
+<section id="keahlian">
+  <div class="wrap">
+    <div class="ring"></div>
+    <h2>Skills &amp; Tools</h2>
+
+    <div class="skills-board">
+
+      <div class="skill-card">
+        <div class="skill-head">
+          <h3>Soft Skills</h3>
+          <span class="bar"></span>
+        </div>
+
+        <ul class="skill-list">
+          <li>Detail-Oriented &amp; Teliti</li>
+          <li>Cekatan &amp; Time Management</li>
+          <li>Analytical Thinking</li>
+          <li>Problem-Solving</li>
+          <li>Teamwork &amp; Collaboration</li>
+          <li>Communication &amp; Coordination</li>
+          <li>Adaptability</li>
+          <li>Fast Learner</li>
+        </ul>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-head">
+          <h3>Hard Skills</h3>
+          <span class="bar"></span>
+        </div>
+
+        <ul class="skill-list">
+          <li>IT Support</li>
+          <li>Hardware &amp; Network Troubleshooting</li>
+          <li>Software Installation & Configuration</li>
+          <li>Front-End Web Development (HTML, CSS, JavaScript)</li>
+          <li>Interactive Application Development (Unity, Blender, Python Scripting)</li>
+          <li>Google Apps Script</li>
+          <li>Microsoft Office</li>
+        </ul>
+      </div>
+
+      <div class="skill-card tools-card">
+        <div class="skill-head">
+          <h3>Tools</h3>
+          <span class="bar"></span>
+        </div>
+
+        <div class="tools-grid">
+
+          <div class="tool-item">
+            <div class="tool-ic-box">
+              <img src="https://cdn.jsdelivr.net/gh/selfhst/icons/svg/mikrotik.svg" alt="Winbox" loading="lazy">
+            </div>
+            <span>Winbox</span>
+          </div>
+
+          <div class="tool-item">
+            <div class="tool-ic-box">
+              <img src="https://img.icons8.com/color/96/visual-studio-code-2019.png" alt="VS Code" loading="lazy">
+            </div>
+            <span>VS Code</span>
+          </div>
+
+          <div class="tool-item">
+            <div class="tool-ic-box">
+              <img src="https://img.icons8.com/color/96/unity.png" alt="Unity" loading="lazy">
+            </div>
+            <span>Unity</span>
+          </div>
+
+          <div class="tool-item">
+            <div class="tool-ic-box">
+              <img src="https://img.icons8.com/color/96/blender-3d.png" alt="Blender" loading="lazy">
+            </div>
+            <span>Blender</span>
+          </div>
+
+          <div class="tool-item">
+            <div class="tool-ic-box">
+              <img src="https://img.icons8.com/color/96/microsoft-excel-2019--v1.png" alt="Excel" loading="lazy">
+            </div>
+            <span>Excel</span>
+          </div>
+
+          <div class="tool-item">
+            <div class="tool-ic-box">
+              <img src="https://img.icons8.com/color/96/microsoft-word-2019--v2.png" alt="Word" loading="lazy">
+            </div>
+            <span>Word</span>
+          </div>
+
+          <div class="tool-item">
+            <div class="tool-ic-box">
+              <img src="https://img.icons8.com/color/96/google-sheets.png" alt="Google Sheets" loading="lazy">
+            </div>
+            <span>Sheets</span>
+          </div>
+
+          <div class="tool-item">
+            <div class="tool-ic-box">
+              <img src="https://img.icons8.com/color/96/google-docs--v2.png" alt="Google Docs" loading="lazy">
+            </div>
+            <span>Docs</span>
+          </div>
+
+          <div class="tool-item">
+            <div class="tool-ic-box">
+              <img src="https://img.icons8.com/color/96/google-drive--v2.png" alt="Google Drive" loading="lazy">
+            </div>
+            <span>Drive</span>
+          </div>
+
+          <div class="tool-item">
+            <div class="tool-ic-box">
+              <img src="https://img.icons8.com/color/96/microsoft-powerpoint-2019--v1.png" alt="PowerPoint" loading="lazy">
+            </div>
+            <span>PowerPoint</span>
+          </div>
+
+          <div class="tool-item">
+            <div class="tool-ic-box">
+              <img src="https://img.icons8.com/color/96/canva.png" alt="Canva" loading="lazy">
+            </div>
+            <span>Canva</span>
+          </div>
+
+          <div class="tool-item">
+            <div class="tool-ic-box">
+              <img src="https://cdn.jsdelivr.net/gh/selfhst/icons/png/capcut.png" alt="CapCut" loading="lazy">
+            </div>
+            <span>CapCut</span>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SERTIFIKASI & PELATIHAN -->
+<section id="sertifikat">
+  <div class="wrap">
+    <div class="ring"></div>
+    <div class="sec-head">
+      <span class="sec-eyebrow">CERTIFICATIONS &amp; CREDENTIALS</span>
+      <h2>Sertifikasi &amp; Pelatihan</h2>
+    </div>
+
+    <div class="cert-grid">
+
+      <!-- Sertifikat 1: PT. Güntner Indonesia -->
+      <article class="cert-card reveal">
+        <div class="cert-glow"></div>
+
+        <div class="cert-img-wrap">
+          <img src="foto/cert-guntner.jpg" alt="Sertifikat On Job Training PT Güntner Indonesia" loading="lazy" onerror="this.onerror=null;this.src='foto/it.jpg';">
+        </div>
+
+        <div class="cert-top">
+          <div class="cert-badge">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 2L3 7v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-5.45 9-12V7l-9-5z"/><path d="M9 12l2 2 4-4"/></svg>
+            <span>IT Department OJT</span>
+          </div>
+          <span class="cert-date">Agu 2024 – Sep 2024</span>
+        </div>
+
+        <div class="cert-body">
+          <div class="cert-icon-box">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="var(--violet)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+              <line x1="8" y1="21" x2="16" y2="21"></line>
+              <line x1="12" y1="17" x2="12" y2="21"></line>
+            </svg>
+          </div>
+          <div class="cert-info">
+            <h3>On Job Training — IT Department</h3>
+            <p class="cert-issuer">PT. Güntner Indonesia</p>
+          </div>
+        </div>
+
+        <p class="cert-desc">
+          Pelatihan kerja praktek profesional di departemen IT dengan fokus pada pemeliharaan hardware &amp; software, monitoring jaringan internal, troubleshooting perangkat pengguna, serta pengelolaan administrasi aset IT.
+        </p>
+
+        <div class="cert-tags">
+          <span>IT Support</span>
+          <span>Hardware &amp; Network</span>
+          <span>Asset Administration</span>
+          <span>User Support</span>
+        </div>
+
+        <div class="cert-footer">
+          <div class="cert-status good">
+            <span class="dot"></span>
+            <b>Hasil: BAIK</b>
+          </div>
+          <span class="cert-verified">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            Terverifikasi Official
+          </span>
+        </div>
+      </article>
+
+      <!-- Sertifikat 2: Kemnaker RI & UPT BLK Pasuruan -->
+      <article class="cert-card reveal">
+        <div class="cert-glow"></div>
+
+        <div class="cert-img-wrap">
+          <img src="foto/cert-blk.jpg" alt="Sertifikat Practical Office Advance Kemnaker UPT BLK Pasuruan" loading="lazy" onerror="this.onerror=null;this.src='foto/uhuy.webp';">
+        </div>
+
+        <div class="cert-top">
+          <div class="cert-badge blk">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+            <span>Kemnaker RI Certified</span>
+          </div>
+          <span class="cert-date">Feb 2022 – Mar 2022</span>
+        </div>
+
+        <div class="cert-body">
+          <div class="cert-icon-box">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#38ef7d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+              <polyline points="14 2 14 8 20 8"></polyline>
+              <line x1="16" y1="13" x2="8" y2="13"></line>
+              <line x1="16" y1="17" x2="8" y2="17"></line>
+            </svg>
+          </div>
+          <div class="cert-info">
+            <h3>Practical Office Advance (260 JP)</h3>
+            <p class="cert-issuer">UPT BLK Pasuruan — Disnaker Prov. Jatim</p>
+          </div>
+        </div>
+
+        <p class="cert-desc">
+          Pelatihan Berbasis Kompetensi Kejuruan tingkat lanjut (260 Jam Pelatihan). Menguasai otomatisasi administrasi perkantoran, pengolahan data kompleks, efisiensi kerja, dan manajemen dokumen digital.
+        </p>
+
+        <div class="cert-tags">
+          <span>Practical Office</span>
+          <span>Data Administration</span>
+          <span>MS Office Advance</span>
+          <span>Disnaker Prov. Jatim</span>
+        </div>
+
+        <div class="cert-footer">
+          <div class="cert-status competent">
+            <span class="dot"></span>
+            <b>Status: KOMPETEN / LULUS</b>
+          </div>
+          <span class="cert-no" title="No. Sertifikat: 2204255ADA87CB / Reg BLK: 563/INST.103/108.7.03/2022">
+            No: 2204255ADA87CB
+          </span>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- PENCAPAIAN -->
+<section id="pencapaian">
+  <div class="wrap">
+    <h2>Pencapaian &amp; Project</h2>
+
+    <div class="ach">
+      <div class="stack">
+        <button class="on" data-i="0" aria-label="Foto Aplikasi Hijaiyah XR">
+          <img src="foto/ach2.jpg" alt="Presentasi aplikasi pembelajaran Hijaiyah XR">
+        </button>
+        <button data-i="1" aria-label="Foto Juara 1 PORMA UMSIDA">
+          <img src="foto/ach1.jpg" alt="Hafid pada ajang PORMA UMSIDA">
+        </button>
+      </div>
+
+      <div>
+        <div class="tabs" role="tablist">
+          <button role="tab" aria-selected="true" data-i="0">
+            Aplikasi Hijaiyah XR
+          </button>
+          <button role="tab" aria-selected="false" data-i="1">
+            Juara 1 PORMA UMSIDA
+          </button>
+        </div>
+
+        <div id="ap" role="tabpanel" aria-live="polite">
+          <span class="yr">2026</span>
+          <h3>Aplikasi Pembelajaran Hijaiyah Extended Reality (XR)</h3>
+          <p>
+            Mengembangkan media edukasi interaktif berbasis Oculus Quest 2 menggunakan Unity dan Blender (dengan optimasi scripting Python bpy), terintegrasi dengan panduan audio makhraj.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MOTIVASI & NILAI-NILAI -->
+<section id="motivasi">
+  <div class="wrap">
+
+    <div class="qbox">
+      <div class="mark" aria-hidden="true">“</div>
+      <p class="q">
+        aku belajar bahwa kunci untuk bertahan hidup bukanlah selalu berpikir positif, tetapi mempunyai kemampuan untuk menerima. Menerima jika tidak semua hari akan berjalan baik, tidak semua rencana akan berjalan lancar, tidak semua orang akan berlaku baik ketika kamu baik kepada mereka. Dan itu semua tidak apa-apa.
+      </p>
+    </div>
+
+    <div class="nm">
+      <div>
+        <h2>Nilai &amp; Motivasi</h2>
+
+        <div class="blk">
+          <span class="num">01</span>
+          <div>
+            <h3>Motivasi Diri</h3>
+            <p>
+              Saya tidak harus menjadi orang paling hebat hari ini. Saya hanya perlu menjadi lebih baik daripada diri saya yang kemarin. Selama saya masih mau belajar, berusaha, dan memperbaiki kesalahan, perjalanan saya belum berakhir. Kesuksesan bukan hanya tentang seberapa cepat saya mencapai tujuan, tetapi tentang seberapa kuat saya bertahan dan terus melangkah ketika keadaan tidak mudah.
+            </p>
+          </div>
+        </div>
+
+        <div class="blk">
+          <span class="num">02</span>
+          <div>
+            <h3>Nilai-Nilai yang Dipegang</h3>
+
+            <div class="vals">
+              <div class="v">
+                <i aria-hidden="true">🤝</i>
+                <p>
+                  <b>Integritas &amp; Tanggung Jawab:</b>
+                  Memastikan setiap tugas diselesaikan dengan akurasi tinggi dan penuh komitmen.
+                </p>
+              </div>
+
+              <div class="v">
+                <i aria-hidden="true">🚀</i>
+                <p>
+                  <b>Pembelajar Cepat (Fast Learner):</b>
+                  Selalu siap beradaptasi dengan perkembangan teknologi modern dan tantangan kerja baru.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- HOBI -->
+<section id="hobi">
+  <div class="wrap">
+    <div class="hob">
+
+      <div>
+        <h2>Hobi &amp; Minat</h2>
+
+        <p>
+          Minat saya berfokus pada pengembangan teknologi informasi, efisiensi infrastruktur jaringan, serta eksplorasi penerapan kecerdasan buatan (Artificial Intelligence) untuk mendukung produktivitas kerja.
+        </p>
+
+        <div class="hbs">
+
+          <div class="hb">
+            <i aria-hidden="true">🏸</i>
+            <h3>Olahraga Badminton</h3>
+            <p>
+              Melatih ketangkasan, fokus, dan strategi permainan sekaligus menjaga kebugaran fisik serta kerja sama tim.
+            </p>
+          </div>
+
+          <div class="hb">
+            <i aria-hidden="true">🏃</i>
+            <h3>Olahraga Jogging</h3>
+            <p>
+              Menjaga stamina dan kebugaran tubuh, sekaligus menjadi waktu tenang untuk menjernihkan pikiran.
+            </p>
+          </div>
+
+        </div>
+      </div>
+
+      <img src="foto/hobby.webp" alt="Ilustrasi minat dan produktivitas">
+
+    </div>
+  </div>
+</section>
+
+<!-- KONTAK -->
+<section id="kontak">
+  <div class="wrap">
+    <div class="ct">
+
+      <div>
+        <h2>Hubungi Saya</h2>
+
+        <p>
+          Siap bergabung dan berkontribusi secara teliti, solutif, serta adaptif untuk posisi Junior Network Administrator maupun Junior Web &amp; Application Development.
+        </p>
+
+        <div class="ln">
+          <i class="ic">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="12" fill="#25D366"/>
+              <path d="M12 5.2a6.8 6.8 0 0 0-5.8 10.3L5.2 18.8l3.4-1A6.8 6.8 0 1 0 12 5.2z" fill="none" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/>
+              <path d="M9.6 9.2c.2-.4.5-.4.7-.2l.6 1.2c.1.2 0 .4-.1.5l-.4.5c.5 1 1.3 1.8 2.3 2.3l.5-.5c.2-.2.4-.2.5-.1l1.2.6c.2.1.2.4 0 .7-.4.8-1.2 1.1-2.2.7-1.7-.6-3.2-2.1-3.8-3.8-.3-.9 0-1.5.7-1.9z" fill="#fff"/>
+            </svg>
+          </i>
+          <span>
+            <a href="https://wa.me/6281231029961?text=Halo%20Hafid%2C%20saya%20melihat%20portofolio%20Anda." target="_blank" rel="noopener">081231029961</a>
+          </span>
+          <button data-copy="081231029961" aria-label="Salin nomor WhatsApp">Salin</button>
+        </div>
+
+        <div class="ln">
+          <i class="ic">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="1.5" y="4" width="21" height="16" rx="2.5" fill="#fff" stroke="#e4dcf0"/>
+              <path d="M3 18.5V8" stroke="#4285F4" stroke-width="2.6" stroke-linecap="round"/>
+              <path d="M21 18.5V8" stroke="#34A853" stroke-width="2.6" stroke-linecap="round"/>
+              <path d="M3.4 7.2 12 13.6l8.6-6.4" fill="none" stroke="#EA4335" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </i>
+          <span>
+            <a href="mailto:hafidzmasnurillah@gmail.com">hafidzmasnurillah@gmail.com</a>
+          </span>
+          <button data-copy="hafidzmasnurillah@gmail.com" aria-label="Salin alamat email">Salin</button>
+        </div>
+
+        <div class="ln">
+          <i class="ic">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="1" y="1" width="22" height="22" rx="4.5" fill="#0A66C2"/>
+              <circle cx="7.2" cy="7.6" r="1.6" fill="#fff"/>
+              <rect x="5.8" y="10.3" width="2.8" height="7.7" fill="#fff"/>
+              <path d="M10.4 10.3h2.7v1.2c.5-.9 1.5-1.4 2.7-1.4 2.2 0 3.1 1.4 3.1 3.6V18h-2.8v-4.2c0-1-.3-1.7-1.3-1.7s-1.6.7-1.6 1.7V18h-2.8z" fill="#fff"/>
+            </svg>
+          </i>
+          <span>
+            <a href="https://www.linkedin.com/in/hafidz-masnurillah-918b6a318" target="_blank" rel="noopener">linkedin.com/in/hafidz-masnurillah-918b6a318</a>
+          </span>
+          <button data-copy="https://www.linkedin.com/in/hafidz-masnurillah-918b6a318" aria-label="Salin tautan LinkedIn">Salin</button>
+        </div>
+
+      </div>
+
+      <img src="foto/mail.jpg" alt="Ilustrasi email dan pesan">
+
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>© 2026 by Hafid Masnurillah S.Kom</footer>
+
+<div id="toast" role="status"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="script.js?v=17.0"></script>
+</body>
+</html>
