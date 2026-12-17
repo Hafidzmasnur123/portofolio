@@ -115,8 +115,9 @@ h3 {
 
 .meta {
   display: flex;
-  flex-wrap: wrap;
-  gap: 4px 18px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
   color: var(--mute);
   font-size: clamp(0.82rem, 1.5vw, 0.9rem);
   margin-top: 6px;
